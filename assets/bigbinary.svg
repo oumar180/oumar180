@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="BigBinary : Calcul sur de grands entiers binaires, bit par bit.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="418" height="298" rx="12" fill="#0f1a30" stroke="#2f4469" stroke-width="2"/>
+<path d="M2 128V13a11 11 0 0 1 11-11H407a11 11 0 0 1 11 11V128Z" fill="#16243f"/>
+<text x="150" y="42" font-size="24" fill="#a9bcdc"> </text><text x="180" y="42" font-size="24" fill="#a9bcdc">1</text><text x="210" y="42" font-size="24" fill="#a9bcdc">0</text><text x="240" y="42" font-size="24" fill="#a9bcdc">1</text><text x="270" y="42" font-size="24" fill="#a9bcdc">1</text><text x="118" y="76" font-size="24" fill="#a9bcdc">+</text><text x="150" y="76" font-size="24" fill="#a9bcdc"> </text><text x="180" y="76" font-size="24" fill="#a9bcdc">0</text><text x="210" y="76" font-size="24" fill="#a9bcdc">1</text><text x="240" y="76" font-size="24" fill="#a9bcdc">1</text><text x="270" y="76" font-size="24" fill="#a9bcdc">0</text><path d="M116 87H296" stroke="#a9bcdc" stroke-width="2"/><text x="150" y="114" font-size="24" fill="#ffb454">1</text><text x="180" y="114" font-size="24" fill="#ffb454">0</text><text x="210" y="114" font-size="24" fill="#ffb454">0</text><text x="240" y="114" font-size="24" fill="#ffb454">0</text><text x="270" y="114" font-size="24" fill="#ffb454">1</text>
+<text x="22" y="170" font-size="25" font-weight="700" fill="#f6f1e7">BigBinary</text>
+<text x="398" y="169" font-size="15" text-anchor="end" fill="#ffb454">en équipe</text>
+<text x="22" y="204" font-size="16" fill="#a9bcdc">Calcul sur de grands entiers</text><text x="22" y="227" font-size="16" fill="#a9bcdc">binaires, bit par bit.</text>
+<text x="22" y="272" font-size="15" fill="#f6f1e7">C · CMake</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Ghost : Messagerie chiffrée : le serveur relaie sans pouvoir lire.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.p{animation:m 4s ease-in-out infinite}@keyframes m{0%{transform:translateX(-50px)}100%{transform:translateX(215px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="418" height="298" rx="12" fill="#0f1a30" stroke="#2f4469" stroke-width="2"/>
+<path d="M2 128V13a11 11 0 0 1 11-11H407a11 11 0 0 1 11 11V128Z" fill="#16243f"/>
+<path d="M100 65H320" stroke="#2f4469" stroke-width="2" stroke-dasharray="5 6"/><g class="p"><rect x="112" y="54" width="34" height="22" rx="4" fill="#ffb454"/><text x="129" y="70" font-size="14" font-weight="700" text-anchor="middle" fill="#0f1a30">9f</text></g><rect x="22" y="42" width="78" height="46" rx="8" fill="#0f1a30" stroke="#a9bcdc" stroke-width="2"/><text x="61" y="71" font-size="16" text-anchor="middle" fill="#f6f1e7">alice</text><rect x="171" y="42" width="78" height="46" rx="8" fill="#0f1a30" stroke="#a9bcdc" stroke-width="2"/><text x="210" y="71" font-size="16" text-anchor="middle" fill="#f6f1e7">relais</text><rect x="320" y="42" width="78" height="46" rx="8" fill="#0f1a30" stroke="#a9bcdc" stroke-width="2"/><text x="359" y="71" font-size="16" text-anchor="middle" fill="#f6f1e7">bob</text>
+<text x="22" y="170" font-size="25" font-weight="700" fill="#f6f1e7">Ghost</text>
+<text x="398" y="169" font-size="15" text-anchor="end" fill="#ffb454">cyber</text>
+<text x="22" y="204" font-size="16" fill="#a9bcdc">Messagerie chiffrée : le serveur</text><text x="22" y="227" font-size="16" fill="#a9bcdc">relaie sans pouvoir lire.</text>
+<text x="22" y="272" font-size="15" fill="#f6f1e7">Python · X25519 · ChaCha20</text>
+</svg>
