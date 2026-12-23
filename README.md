@@ -8,7 +8,7 @@ Je développe des outils autour de deux sujets : **faire parler les données** e
 Messagerie chiffrée de bout en bout : le serveur relaie les messages sans pouvoir les lire. Les tests simulent un serveur malveillant, le rejeu et l'usurpation d'identité.
 `Python` `X25519` `Ed25519` `ChaCha20-Poly1305`
 
-### [Usine Mouna](https://github.com/oumar180/my_usine) · données
+### [Gestion d’usine d’eau](https://github.com/oumar180/my_usine) · données
 Suivi quotidien d'une usine d'eau : production, ventes, stock et bénéfice.
 `React` `Supabase` `SQL`
 
