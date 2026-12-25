@@ -28,7 +28,7 @@ query($login: String!) {
     }
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
       totalCount
-      nodes { languages(first: 20) { edges { size node { name } } } }
+      nodes { name languages(first: 20) { edges { size node { name } } } }
     }
   }
 }
@@ -43,7 +43,11 @@ def lire(login: str) -> dict:
         donnees = json.load(reponse)
     if donnees.get("errors"):
         sys.exit(f"GitHub a refusé la demande : {donnees['errors']}")
-    return donnees["data"]["user"]
+    user = donnees["data"]["user"]
+    # La page de profil est elle-même un dépôt, mais pas un projet.
+    projets = [d for d in user["repositories"]["nodes"] if d["name"] != login]
+    user["repositories"] = {"totalCount": len(projets), "nodes": projets}
+    return user
 
 
 def serie_max(nombres: list[int]) -> int:
