@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="assets/banniere.svg" alt="Oumar, data et cybersécurité" width="100%">
+  <img src="assets/banniere.svg" alt="Oumar, data and cybersecurity" width="100%">
 </p>
 
-<h3 align="center">Je fais parler les données et j'assure leur protection.</h3>
+<h3 align="center">I make data speak, and I keep it safe.</h3>
 
 <p align="center">
-  <a href="https://github.com/oumar180/Sentinelle"><img src="assets/sentinelle.svg" alt="Sentinelle, détection d'attaques en Python : elle relie les lignes des journaux d'un serveur et reconnaît une intrusion" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/oumar180/Ghost"><img src="assets/ghost.svg" alt="Ghost, messagerie chiffrée de bout en bout en Python : le message d'Alice traverse le serveur chiffré, seul Bob peut le lire" width="100%"></a>
+  <a href="https://github.com/oumar180/Sentinelle"><img src="assets/sentinelle.svg" alt="Sentinelle, attack detection in Python: it connects the lines of a server's logs and recognises an intrusion" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/oumar180/my_usine"><img src="assets/usine.svg" alt="Débit, suivi d'une usine d'eau : production, ventes, stock et bénéfice, avec React et Supabase" width="410"></a>
-  <a href="https://github.com/oumar180/Projet_BigBinary"><img src="assets/bigbinary.svg" alt="BigBinary, projet d'équipe en C : calcul sur de grands entiers binaires" width="410"></a>
+  <a href="https://github.com/oumar180/Ghost"><img src="assets/ghost.svg" alt="Ghost, an end-to-end encrypted messenger in Python: Alice's message crosses the server encrypted, only Bob can read it" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/oumar180/oumar180/activite/activite.svg" alt="Langages utilisés dans mes projets et activité, mis à jour chaque jour" width="100%">
+  <a href="https://github.com/oumar180/my_usine"><img src="assets/usine.svg" alt="Débit, tracking a water plant: production, sales, stock and profit, with React and Supabase" width="410"></a>
+  <a href="https://github.com/oumar180/Projet_BigBinary"><img src="assets/bigbinary.svg" alt="BigBinary, a team project in C: arithmetic on big binary integers" width="410"></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/oumar180/oumar180/activite/activite.svg" alt="Languages used in my projects and activity, updated daily" width="100%">
 </p>
 
 <p align="center">

@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="Ghost : le message d’Alice traverse le serveur chiffré, seul Bob le lit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="Ghost: Alice’s message crosses the server encrypted, only Bob reads it">
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.ty{animation:ty 9s steps(9) -7.2s infinite}.p1,.p2,.x,.cy,.cl{animation-duration:9s;animation-delay:-7.2s;animation-iteration-count:infinite}.p1{animation-name:p1}.p2{animation-name:p2}.x0{animation-name:x0}@keyframes x0{0%,34%{opacity:0}35%,96%{opacity:1}100%{opacity:0}}.x1{animation-name:x1}@keyframes x1{0%,37%{opacity:0}38%,96%{opacity:1}100%{opacity:0}}.x2{animation-name:x2}@keyframes x2{0%,40%{opacity:0}41%,96%{opacity:1}100%{opacity:0}}.x3{animation-name:x3}@keyframes x3{0%,43%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}.cy{animation-name:cy}.cl{animation-name:cl}@keyframes ty{0%,3%{transform:translateX(-162px)}16%,100%{transform:none}}@keyframes p1{0%,20%{opacity:0;transform:none}22%{opacity:1}33%{opacity:1;transform:translateX(70px)}35%,100%{opacity:0;transform:translateX(70px)}}@keyframes p2{0%,48%{opacity:0;transform:none}50%{opacity:1}61%{opacity:1;transform:translateX(70px)}63%,100%{opacity:0;transform:translateX(70px)}}@keyframes cy{0%,62%{opacity:0}63%,69%{opacity:1}70%,100%{opacity:0}}@keyframes cl{0%,69%{opacity:0}70%,97%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="1" y="1" width="858" height="428" rx="16" fill="#0b1426" stroke="#2c4168" stroke-width="2"/>
-<text x="34" y="70" font-size="46" font-weight="700" fill="#f6f1e7">Ghost</text><text x="826" y="66" font-size="24" text-anchor="end" fill="#ffb454">cybersécurité</text>
-<text x="34" y="114" font-size="25" fill="#a9bcdc">Le serveur transmet. Il ne peut rien lire.</text>
+<text x="34" y="70" font-size="46" font-weight="700" fill="#f6f1e7">Ghost</text><text x="826" y="66" font-size="24" text-anchor="end" fill="#ffb454">cybersecurity</text>
+<text x="34" y="114" font-size="25" fill="#a9bcdc">The server relays. It cannot read a thing.</text>
 <path d="M234 257H308M552 257H626" stroke="#a9bcdc" stroke-width="2" stroke-dasharray="4 7"/>
 <rect x="34" y="150" width="200" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="54" y="188" font-size="22" fill="#a9bcdc">alice</text>
-<rect x="308" y="150" width="244" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="328" y="188" font-size="22" fill="#a9bcdc">serveur</text>
+<rect x="308" y="150" width="244" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="328" y="188" font-size="22" fill="#a9bcdc">server</text>
 <rect x="626" y="150" width="200" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="646" y="188" font-size="22" fill="#a9bcdc">bob</text>
-<svg x="54" y="230" width="162" height="50"><g><text y="36" font-size="28" font-weight="700" fill="#f6f1e7">rdv à 18h</text><rect class="ty" x="162" width="170" height="50" fill="#13203a"/></g></svg>
+<svg x="54" y="230" width="162" height="50"><g><text y="36" font-size="28" font-weight="700" fill="#f6f1e7">meet at 6</text><rect class="ty" x="162" width="170" height="50" fill="#13203a"/></g></svg>
 <text class="x x0" x="328" y="230" font-size="28" fill="#ffb454">00 35 c4 9b</text>
 <text class="x x1" x="328" y="264" font-size="28" fill="#ffb454">e4 76 78 c7</text>
 <text class="x x2" x="328" y="298" font-size="28" fill="#ffb454">78 07 50 73</text>
 <text class="x x3" x="328" y="332" font-size="28" fill="#ffb454">c7 17 a0 c3</text>
-<text class="cy" x="646" y="266" font-size="28" fill="#ffb454" opacity="0">00 35 c4</text><text class="cl" x="646" y="266" font-size="28" font-weight="700" fill="#f6f1e7">rdv à 18h</text>
+<text class="cy" x="646" y="266" font-size="28" fill="#ffb454" opacity="0">00 35 c4</text><text class="cl" x="646" y="266" font-size="28" font-weight="700" fill="#f6f1e7">meet at 6</text>
 <g class="p1" opacity="0"><rect x="216" y="243" width="40" height="28" rx="6" fill="#ffb454"/><path d="M231 257v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0b1426" stroke-width="2.5"/><rect x="228" y="256" width="16" height="10" rx="2" fill="#0b1426"/></g>
 <g class="p2" opacity="0"><rect x="534" y="243" width="40" height="28" rx="6" fill="#ffb454"/><path d="M549 257v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0b1426" stroke-width="2.5"/><rect x="546" y="256" width="16" height="10" rx="2" fill="#0b1426"/></g>
 <text x="34" y="402" font-size="21" fill="#a9bcdc">Python · X25519 · Ed25519 · ChaCha20-Poly1305</text>

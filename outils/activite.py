@@ -16,7 +16,7 @@ from html import escape
 CREME, BLEU_GRIS, FOND, CASE, TRAIT = "#f6f1e7", "#a9bcdc", "#0b1426", "#13203a", "#2c4168"
 BLEU, ORANGE = "#3d62a3", "#ffb454"
 SEUIL = 100
-MOIS = "jan fév mar avr mai juin juil août sep oct nov déc".split()
+MOIS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 REQUETE = """
 query($login: String!) {
   user(login: $login) {
@@ -87,14 +87,14 @@ def dessiner_langages(user: dict) -> str:
             f'fill="{BLEU if k else ORANGE}" style="animation-delay:{k * 0.1:.1f}s"/>'
             f'<text x="680" y="{y}" font-size="21" text-anchor="end" fill="{CREME}">{taille / somme:.0%}</text>'
             f'<text x="826" y="{y}" font-size="18" text-anchor="end" fill="{BLEU_GRIS}">'
-            f'{n} projet{"s" if n > 1 else ""}</text>'
+            f'{n} project{"s" if n > 1 else ""}</text>'
         )
     haut = 142 + len(choisis) * 42 - 8
     resume = ", ".join(f"{nom} {taille / somme:.0%}" for nom, taille in choisis)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 {haut}" role="img" aria-label="Langages de mes projets : {escape(resume)}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 {haut}" role="img" aria-label="Languages in my projects: {escape(resume)}">
 {STYLE}
 <rect x="1" y="1" width="858" height="{haut - 2}" rx="16" fill="{FOND}" stroke="{TRAIT}" stroke-width="2"/>
-<text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Langages</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">dans mes projets</text>
+<text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Languages</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">across my projects</text>
 {chr(10).join(corps)}
 </svg>
 """
@@ -119,14 +119,14 @@ def dessiner_activite(user: dict) -> str:
     total = calendrier["totalContributions"]
     chiffres = [
         (total, "contributions"),
-        (sum(1 for n in jours if n), "jours actifs"),
-        (serie_max(jours), "jours d’affilée"),
-        (user["repositories"]["totalCount"], "projets publics"),
+        (sum(1 for n in jours if n), "active days"),
+        (serie_max(jours), "day streak"),
+        (user["repositories"]["totalCount"], "public projects"),
     ]
     corps = []
     for k, (valeur, nom) in enumerate(chiffres):
         x = 34 + k * 204
-        texte = f"{valeur:,}".replace(",", "\u202f")
+        texte = f"{valeur:,}"
         corps.append(f'<text x="{x}" y="144" font-size="40" font-weight="700" fill="{CREME}">{texte}</text>')
         corps.append(f'<text x="{x}" y="172" font-size="18" fill="{BLEU_GRIS}">{nom}</text>')
 
@@ -155,12 +155,12 @@ def dessiner_activite(user: dict) -> str:
         corps.append(f'<text x="806" y="{y}" font-size="17" text-anchor="end" fill="{BLEU_GRIS}">{part:.0%}</text>')
 
     resume = ", ".join(f"{v} {n}" for v, n in chiffres)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="Activité GitHub sur un an : {resume}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="GitHub activity over one year: {resume}">
 {STYLE}
 <rect x="1" y="1" width="858" height="428" rx="16" fill="{FOND}" stroke="{TRAIT}" stroke-width="2"/>
-<text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Activité</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">12 derniers mois</text>
-<rect x="34" y="194" width="448" height="202" rx="12" fill="{CASE}" stroke="{TRAIT}" stroke-width="2"/><text x="54" y="222" font-size="17" fill="{BLEU_GRIS}">contributions par semaine</text>
-<rect x="506" y="194" width="320" height="202" rx="12" fill="{CASE}" stroke="{TRAIT}" stroke-width="2"/><text x="526" y="222" font-size="17" fill="{BLEU_GRIS}">langages de mes projets</text>
+<text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Activity</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">last 12 months</text>
+<rect x="34" y="194" width="448" height="202" rx="12" fill="{CASE}" stroke="{TRAIT}" stroke-width="2"/><text x="54" y="222" font-size="17" fill="{BLEU_GRIS}">contributions per week</text>
+<rect x="506" y="194" width="320" height="202" rx="12" fill="{CASE}" stroke="{TRAIT}" stroke-width="2"/><text x="526" y="222" font-size="17" fill="{BLEU_GRIS}">languages in my projects</text>
 {chr(10).join(corps)}
 </svg>
 """
