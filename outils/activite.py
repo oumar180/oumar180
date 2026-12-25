@@ -1,5 +1,8 @@
 """Dessine la carte d'activité du profil à partir des données publiques de GitHub.
 
+Sous SEUIL contributions sur un an, seuls les langages sont montrés : un graphique presque vide
+n'apprend rien. Au-delà, le graphique d'activité apparaît de lui-même.
+
 Usage : GITHUB_TOKEN=… python outils/activite.py oumar180 activite.svg
 """
 
@@ -12,6 +15,7 @@ from html import escape
 
 CREME, BLEU_GRIS, FOND, CASE, TRAIT = "#f6f1e7", "#a9bcdc", "#0b1426", "#13203a", "#2c4168"
 BLEU, ORANGE = "#3d62a3", "#ffb454"
+SEUIL = 100
 MOIS = "jan fév mar avr mai juin juil août sep oct nov déc".split()
 REQUETE = """
 query($login: String!) {
@@ -50,7 +54,55 @@ def serie_max(nombres: list[int]) -> int:
     return meilleure
 
 
+STYLE = (
+    "<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}"
+    ".b{transform-box:fill-box;transform-origin:bottom;animation:u .7s cubic-bezier(.2,.8,.2,1) backwards}"
+    "@keyframes u{from{transform:scaleY(.04)}}"
+    ".l{transform-box:fill-box;transform-origin:left;animation:v .9s cubic-bezier(.2,.8,.2,1) backwards}"
+    "@keyframes v{from{transform:scaleX(.02)}}"
+    "@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>"
+)
+
+
+def dessiner_langages(user: dict) -> str:
+    tailles, projets = Counter(), Counter()
+    for depot in user["repositories"]["nodes"]:
+        for e in depot["languages"]["edges"]:
+            tailles[e["node"]["name"]] += e["size"]
+            projets[e["node"]["name"]] += 1
+    somme = sum(tailles.values()) or 1
+    choisis = tailles.most_common(4)
+    plus_grand = choisis[0][1] if choisis else 1
+    corps = []
+    for k, (nom, taille) in enumerate(choisis):
+        y, largeur = 142 + k * 42, max(taille / plus_grand * 400, 4)
+        n = projets[nom]
+        corps.append(
+            f'<text x="34" y="{y}" font-size="21" fill="{CREME}">{escape(nom)}</text>'
+            f'<rect class="l" x="190" y="{y - 15}" width="{largeur:.1f}" height="16" rx="3" '
+            f'fill="{BLEU if k else ORANGE}" style="animation-delay:{k * 0.1:.1f}s"/>'
+            f'<text x="680" y="{y}" font-size="21" text-anchor="end" fill="{CREME}">{taille / somme:.0%}</text>'
+            f'<text x="826" y="{y}" font-size="18" text-anchor="end" fill="{BLEU_GRIS}">'
+            f'{n} projet{"s" if n > 1 else ""}</text>'
+        )
+    haut = 142 + len(choisis) * 42 - 8
+    resume = ", ".join(f"{nom} {taille / somme:.0%}" for nom, taille in choisis)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 {haut}" role="img" aria-label="Langages de mes projets : {escape(resume)}">
+{STYLE}
+<rect x="1" y="1" width="858" height="{haut - 2}" rx="16" fill="{FOND}" stroke="{TRAIT}" stroke-width="2"/>
+<text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Langages</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">dans mes projets</text>
+{chr(10).join(corps)}
+</svg>
+"""
+
+
 def dessiner(user: dict) -> str:
+    if user["contributionsCollection"]["contributionCalendar"]["totalContributions"] < SEUIL:
+        return dessiner_langages(user)
+    return dessiner_activite(user)
+
+
+def dessiner_activite(user: dict) -> str:
     calendrier = user["contributionsCollection"]["contributionCalendar"]
     semaines = [s["contributionDays"] for s in calendrier["weeks"]]
     jours = [j["contributionCount"] for s in semaines for j in s]
@@ -100,7 +152,7 @@ def dessiner(user: dict) -> str:
 
     resume = ", ".join(f"{v} {n}" for v, n in chiffres)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="Activité GitHub sur un an : {resume}">
-<style>text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}}.b{{transform-box:fill-box;transform-origin:bottom;animation:u .7s cubic-bezier(.2,.8,.2,1) backwards}}@keyframes u{{from{{transform:scaleY(.04)}}}}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
+{STYLE}
 <rect x="1" y="1" width="858" height="428" rx="16" fill="{FOND}" stroke="{TRAIT}" stroke-width="2"/>
 <text x="34" y="70" font-size="46" font-weight="700" fill="{CREME}">Activité</text><text x="826" y="66" font-size="24" text-anchor="end" fill="{ORANGE}">12 derniers mois</text>
 <rect x="34" y="194" width="448" height="202" rx="12" fill="{CASE}" stroke="{TRAIT}" stroke-width="2"/><text x="54" y="222" font-size="17" fill="{BLEU_GRIS}">contributions par semaine</text>
