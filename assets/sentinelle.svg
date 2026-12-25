@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="Sentinelle : elle relie des lignes de journal et reconnaît une intrusion">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.a{animation:9s -7s infinite}.j0{animation-name:j0}@keyframes j0{0%,4%{opacity:0}7%,96%{opacity:1}100%{opacity:0}}.j1{animation-name:j1}@keyframes j1{0%,10%{opacity:0}13%,96%{opacity:1}100%{opacity:0}}.j2{animation-name:j2}@keyframes j2{0%,16%{opacity:0}19%,96%{opacity:1}100%{opacity:0}}.j3{animation-name:j3}@keyframes j3{0%,22%{opacity:0}25%,96%{opacity:1}100%{opacity:0}}.e0{animation-name:e0}@keyframes e0{0%,30%{opacity:0}33%,96%{opacity:1}100%{opacity:0}}.e1{animation-name:e1}@keyframes e1{0%,42%{opacity:0}45%,96%{opacity:1}100%{opacity:0}}.e2{animation-name:e2}@keyframes e2{0%,54%{opacity:0}57%,96%{opacity:1}100%{opacity:0}}.v{animation-name:v}@keyframes v{0%,66%{opacity:0}69%,96%{opacity:1}100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="858" height="428" rx="16" fill="#0b1426" stroke="#2c4168" stroke-width="2"/>
+<text x="34" y="70" font-size="46" font-weight="700" fill="#f6f1e7">Sentinelle</text><text x="826" y="66" font-size="24" text-anchor="end" fill="#ffb454">cybersécurité</text>
+<text x="34" y="114" font-size="25" fill="#a9bcdc">Elle relie les traces et raconte l’intrusion.</text>
+<path d="M390 257H436" stroke="#a9bcdc" stroke-width="2" stroke-dasharray="4 7"/>
+<rect x="34" y="150" width="356" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="54" y="188" font-size="22" fill="#a9bcdc">auth.log</text>
+<rect x="436" y="150" width="390" height="214" rx="12" fill="#13203a" stroke="#2c4168" stroke-width="2"/><text x="456" y="188" font-size="22" fill="#a9bcdc">incident</text>
+<g class="a v"><rect x="700" y="166" width="110" height="32" rx="6" fill="#ffb454"/><text x="755" y="188" font-size="18" font-weight="700" text-anchor="middle" fill="#0b1426">critique</text></g>
+<g class="a j0" font-size="20"><text x="54" y="232" fill="#a9bcdc">04:12</text><text x="132" y="232" fill="#a9bcdc">root</text><text x="370" y="232" text-anchor="end" fill="#a9bcdc">refusé</text></g>
+<g class="a j1" font-size="20"><text x="54" y="268" fill="#a9bcdc">04:13</text><text x="132" y="268" fill="#a9bcdc">sauvegarde</text><text x="370" y="268" text-anchor="end" fill="#a9bcdc">refusé</text></g>
+<g class="a j2" font-size="20"><text x="54" y="304" fill="#a9bcdc">04:18</text><text x="132" y="304" fill="#f6f1e7">sauvegarde</text><text x="370" y="304" text-anchor="end" fill="#f6f1e7">accepté</text></g>
+<g class="a j3" font-size="20"><text x="54" y="340" fill="#a9bcdc">04:22</text><text x="132" y="340" fill="#f6f1e7">support</text><text x="370" y="340" text-anchor="end" fill="#f6f1e7">créé</text></g>
+<path d="M467 240V312" stroke="#2c4168" stroke-width="3"/>
+<circle cx="467" cy="233" r="8" fill="#13203a" stroke="#2c4168" stroke-width="3"/><g class="a e0"><circle cx="467" cy="233" r="8" fill="#ffb454"/><text x="488" y="240" font-size="20" fill="#f6f1e7">140 mots de passe testés</text></g>
+<circle cx="467" cy="269" r="8" fill="#13203a" stroke="#2c4168" stroke-width="3"/><g class="a e1"><circle cx="467" cy="269" r="8" fill="#ffb454"/><text x="488" y="276" font-size="20" fill="#f6f1e7">connexion réussie</text></g>
+<circle cx="467" cy="305" r="8" fill="#13203a" stroke="#2c4168" stroke-width="3"/><g class="a e2"><circle cx="467" cy="305" r="8" fill="#ffb454"/><text x="488" y="312" font-size="20" fill="#f6f1e7">compte administrateur créé</text></g>
+<text x="34" y="402" font-size="21" fill="#a9bcdc">Python · règles Sigma · MITRE ATT&amp;CK</text>
+</svg>

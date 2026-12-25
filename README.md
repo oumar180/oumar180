@@ -5,6 +5,10 @@
 <h3 align="center">Je fais parler les données et j'assure leur protection.</h3>
 
 <p align="center">
+  <a href="https://github.com/oumar180/Sentinelle"><img src="assets/sentinelle.svg" alt="Sentinelle, détection d'attaques en Python : elle relie les lignes des journaux d'un serveur et reconnaît une intrusion" width="100%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/oumar180/Ghost"><img src="assets/ghost.svg" alt="Ghost, messagerie chiffrée de bout en bout en Python : le message d'Alice traverse le serveur chiffré, seul Bob peut le lire" width="100%"></a>
 </p>
 
