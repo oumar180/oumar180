@@ -1,0 +1,35 @@
+name: Carte d'activité
+
+# Redessine la carte chaque jour. Elle est rangée dans la branche « activite », réécrite à chaque fois :
+# la mise à jour ne compte pas comme une contribution.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  push:
+    branches: [main]
+    paths: ["outils/activite.py", ".github/workflows/activite.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: activite
+
+jobs:
+  dessiner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 outils/activite.py "$GITHUB_REPOSITORY_OWNER" /tmp/activite.svg
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publier
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan activite
+          git rm -rfq .
+          cp /tmp/activite.svg activite.svg
+          git add activite.svg
+          git commit -qm "Carte d'activité"
+          git push -qf origin activite
