@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/oumar180/my_usine"><img src="assets/usine.svg" alt="Débit, tracking a water plant: production, sales, stock and profit, with React and Supabase" width="410"></a>
+  <a href="https://github.com/oumar180/Debit"><img src="assets/usine.svg" alt="Débit, tracking a water plant: production, sales, stock and profit, with React and Supabase" width="410"></a>
   <a href="https://github.com/oumar180/Projet_BigBinary"><img src="assets/bigbinary.svg" alt="BigBinary, a team project in C: arithmetic on big binary integers" width="410"></a>
 </p>
 
